@@ -1,0 +1,17 @@
+### Prompt: Write a Hello World program in Python
+Write a Hello World program in Python  # 🌎️🌎️🌎️🌎️🌎️
+
+🌎️🌎️🌎️🌎️🌎️🌎️🌎️🌎️🌎️🌎️🌎️🌎️🌎️🌎️🌎️🌎️🌎️🌎️🌎️�
+
+### Prompt: Explain the concept of recursion in simple terms
+Explain the concept of recursion in simple terms�
+✪外部🗃️🎁
+
+recursion🪪🎙️🎩 can be like a call to action party 🎉
+
+so, in simple terms, recursion is when a function calls itself directly or indirectly. it keeps on repeating a sequence of actions until a condition is met to stop it. it all the while having so many subsecuent calls 🌟
+
+it's like a party planner who loves to party all night long 🥪🎉 until the last🎉 party🎊🎉🎉🎉🥪
+
+and then he/she stops,
+

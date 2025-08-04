@@ -1,0 +1,30 @@
+### Prompt: Write a Hello World program in Python
+Write a Hello World program in Python.
+
+
+```python
+print("Hello, World")
+```
+
+This program will output:
+
+```
+Hello, World
+```
+
+This is a very basic program that prints the string "Hello, World" to the console.
+
+
+### Prompt: Explain the concept of recursion in simple terms
+Explain the concept of recursion in simple terms.
+
+
+Recursion is a method of solving problems where the solution to a problem depends on solutions to smaller instances of the same problem. It's a way of breaking down a problem into smaller, more manageable parts.
+
+For example, consider a problem of calculating the factorial of a number. The factorial of a number n is the product of all positive integers less than or equal to n. For example, the factorial of 5 is 5*4*3*2*1 = 120.
+
+In this case, the problem is broken down into smaller problems:
+
+1. Calculate the factorial of 4.
+2. Calculate the factorial of 3
+
